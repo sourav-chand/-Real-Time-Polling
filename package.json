@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start-test": "node init && node index.js",
-    "start": "node init && nodemon index.js"
+    "start-test": "node index.js",
+    "start": "nodemon index.js"
   },
   "keywords": [],
   "author": "",
